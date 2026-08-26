@@ -1,0 +1,2 @@
+# Pitah-tips
+Gambling tips
